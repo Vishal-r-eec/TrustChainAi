@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pillow
+opencv-python
+deepface
+pytesseract
+mediapipe
+scikit-learn
+xgboost

@@ -1,0 +1,42 @@
+.container {
+  text-align: center;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 30px;
+  border-radius: 15px;
+  width: 80%;
+  margin: auto;
+  margin-bottom: 30px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+  background: white;
+}
+
+h1 {
+  color: #1e3a8a;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+textarea {
+  width: 90%;
+  padding: 10px;
+}
+
+input {
+  padding: 10px;
+}
